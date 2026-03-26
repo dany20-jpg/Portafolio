@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniela Orellana — Portafolio</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="cursor-arrow" id="cursorArrow"></div>
+
+
+  <nav>
+    <div class="nav-logo"><span>Daniela </span>Orellana</div>
+    <ul class="nav-links">
+      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+
+  <div class="hero">
+    <div class="hero-bg"></div>
+
+    <!-- Formas flotantes decorativas -->
+    <div class="shape" style="width:8px;  height:8px;  background:var(--c1); top:20%; left:15%;  animation-duration:6s;   animation-delay:0s;"></div>
+    <div class="shape" style="width:5px;  height:5px;  background:var(--c2); top:60%; left:25%;  animation-duration:8s;   animation-delay:1s;"></div>
+    <div class="shape" style="width:10px; height:10px; background:var(--c3); top:35%; right:20%; animation-duration:7s;   animation-delay:2s;"></div>
+    <div class="shape" style="width:6px;  height:6px;  background:var(--c4); top:70%; right:30%; animation-duration:9s;   animation-delay:0.5s;"></div>
+    <div class="shape" style="width:7px;  height:7px;  background:var(--c5); top:45%; left:8%;   animation-duration:5.5s; animation-delay:3s;"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag">✦ Disponible para trabajar</div>
+
+      <h1 class="hero-name">
+        <span class="color-d">Dan</span>iela<br />
+        <span class="color-o">Ore</span>llana
+      </h1>
+
+      <p class="hero-desc">
+        Desarrolladora creativa que combina código, datos y diseño
+        para construir experiencias digitales que realmente importan.
+      </p>
+
+      <div class="hero-chips">
+        <span class="chip chip-py">🐍 Python</span>
+        <span class="chip chip-js">⚡ JavaScript / TypeScript</span>
+        <span class="chip chip-db">🗄️ SQL / NoSQL</span>
+        <span class="chip chip-ui">🎨 UI/UX Design</span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contact"  class="btn btn-secondary">Contactar</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="skills" class="skills-section">
+    <div class="section-label">Lo que sé hacer</div>
+    <h2 class="section-title">Habilidades &amp; Stack</h2>
+
+    <div class="skills-grid reveal">
+      <div class="skill-card sk-py">
+        <div class="skill-icon">🐍</div>
+        <h3>Python</h3>
+        <p>Scripting, automatización, análisis de datos y desarrollo backend con frameworks como Flask y FastAPI.</p>
+      </div>
+      <div class="skill-card sk-js">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript / TypeScript</h3>
+        <p>Desarrollo web moderno con React, Vue o vanilla JS. Tipado fuerte con TypeScript para proyectos escalables.</p>
+      </div>
+      <div class="skill-card sk-db">
+        <div class="skill-icon">🗄️</div>
+        <h3>Bases de Datos</h3>
+        <p>Diseño y consultas en SQL (PostgreSQL, MySQL) y bases NoSQL (MongoDB, Firebase) según el proyecto.</p>
+      </div>
+      <div class="skill-card sk-ui">
+        <div class="skill-icon">🎨</div>
+        <h3>Diseño UI/UX</h3>
+        <p>Prototipado en Figma, diseño de interfaces centradas en el usuario y sistemas de diseño consistentes.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="projects" class="projects-section">
+    <div class="section-label">Trabajo reciente</div>
+    <h2 class="section-title">Proyectos</h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-thumb pt-1">
+          <div class="project-thumb-decor"></div>
+          🛒
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag pt-green">Python</span>
+            <span class="project-tag pt-yellow">JavaScript</span>
+            <span class="project-tag pt-blue">SQL</span>
+            <span class="project-tag pt-purple">UI/UX</span>
+            <span class="project-tag pt-green">Django</span>
+          </div>
+          <h3>Sistema de Inventario</h3>
+          <p>Sistema web para control de stock, solicitud de artículos y reportes exportables.</p>
+          <a href="https://github.com/dany20-jpg/Inventario" class="project-link">Ver proyecto →</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="transition-delay: 0.1s;">
+        <div class="project-thumb pt-2">
+          <div class="project-thumb-decor"></div>
+          📊
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag pt-yellow">TypeScript</span>
+            <span class="project-tag pt-yellow">JavaScript</span>
+          </div>
+          <h3>Aplicación de Transporte </h3>
+          <p>Aplicación de Gestión Logistica de Transporte.</p>
+          <a href="https://logistica-app-five.vercel.app/" class="project-link">Ver proyecto →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="contact-card reveal">
+      <h3>¿Trabajamos juntos?</h3>
+      <p>
+        Estoy buscando nuevas oportunidades en desarrollo e informática.
+        Si tienes un proyecto interesante o una posición abierta, ¡escríbeme!
+      </p>
+      <div class="contact-links">
+        <a href="mailto:dorellanau.ltpla@gmail.com" class="contact-btn primary-btn">
+          ✉️ Gmail
+        </a>
+        <a href="https://www.linkedin.com/in/daniela-orellana-44837b342/?skipRedirect=true" class="contact-btn">
+          💼 LinkedIn
+        </a>
+        <a href="https://github.com/dany20-jpg" class="contact-btn">
+          🐙 GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <span><span class="y">Daniela </span> Orellana</span>
+    <span>Portafolio · 2026</span>
+  </footer>
+
+  <script>
+
+    const cursorArrow = document.getElementById('cursorArrow');
+
+    cursorArrow.innerHTML = `
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+        <polygon points="2,2 2,18 7,13 10,20 13,19 10,12 17,12"
+          fill="#FF6B6B" stroke="#cc4444" stroke-width="0.8" stroke-linejoin="round"/>
+      </svg>
+    `;
+
+    document.addEventListener('mousemove', (e) => {
+      cursorArrow.style.left = e.clientX + 'px';
+      cursorArrow.style.top  = e.clientY + 'px';
+    });
+
+    document.querySelectorAll('a, button, .project-card, .skill-card, .chip').forEach((el) => {
+      el.addEventListener('mouseenter', () => { cursorArrow.style.transform = 'scale(1.25)'; });
+      el.addEventListener('mouseleave', () => { cursorArrow.style.transform = 'scale(1)'; });
+    });
+
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+
+    document.querySelectorAll('.shape').forEach((shape) => {
+      shape.style.top  = (Math.random() * 80 + 10) + 'vh';
+      shape.style.left = (Math.random() * 85 + 5)  + 'vw';
+    });
+  </script>
+
+</body>
+</html>
